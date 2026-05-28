@@ -1,0 +1,179 @@
+/* ==========================================
+   VARIÁVEIS DE CORES (PALETA CARTOON)
+   ========================================== */
+:root {
+    --cor-principal: #FFC107;      /* Amarelo vibrante cartoon */
+    --cor-secundaria: #4CAF50;     /* Verde natureza */
+    --cor-fundo: #E8F5E9;          /* Fundo verde bem clarinho */
+    --cor-textos: #2E3D49;         /* Azul escuro suave (evita o preto puro) */
+    --cor-botoes: #FF5722;         /* Laranja chamativo para ações */
+    --cor-card-fundo: #FFFFFF;     /* Branco para os blocos */
+    --borda-cartoon: 4px solid #2E3D49; /* Borda grossa estilo desenho animado */
+}
+
+/* ==========================================
+   CONFIGURAÇÕES GERAIS E RESET
+   ========================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth; /* Deixa o movimento de rolar a página suave */
+}
+
+body {
+    font-family: 'Comic Sans MS', 'Fredoka One', 'Segoe UI', sans-serif; /* Fontes amigáveis */
+    background-color: var(--cor-fundo);
+    color: var(--cor-textos);
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 10px;
+}
+
+.text-center { text-align: center; }
+.hide { display: none !important; }
+
+/* ==========================================
+   CABEÇALHO E MENU RESPONSIVO
+   ========================================== */
+.header {
+    background-color: var(--cor-principal);
+    border-bottom: var(--borda-cartoon);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    padding: 10px 0;
+}
+
+.header-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: var(--cor-textos);
+    text-shadow: 2px 2px 0px #FFF;
+}
+.logo span { color: var(--cor-botoes); }
+
+/* Menu de links */
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: var(--cor-textos);
+    font-weight: bold;
+    font-size: 1.1rem;
+    transition: 0.2s;
+}
+
+.nav-link:hover {
+    color: var(--cor-botoes);
+    transform: scale(1.1);
+}
+
+.nav-btn {
+    text-decoration: none;
+    background-color: var(--cor-botoes);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 50px;
+    font-weight: bold;
+    border: 2px solid #2E3D49;
+    box-shadow: 0 4px 0 #2E3D49;
+    transition: 0.2s;
+}
+
+.nav-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 0 #2E3D49;
+}
+
+/* Botão do Hambúrguer (Escondido no Desktop) */
+.menu-toggle {
+    display: none;
+    background: var(--cor-botoes);
+    border: 2px solid #2E3D49;
+    color: white;
+    font-size: 1.5rem;
+    padding: 5px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* ==========================================
+   BANNER PRINCIPAL (HERO)
+   ========================================== */
+.hero {
+    background: linear-gradient(135deg, #A5D6A7, var(--cor-secundaria));
+    padding: 60px 20px;
+    text-align: center;
+    border-bottom: var(--borda-cartoon);
+    margin-bottom: 40px;
+}
+
+.hero-content h1 {
+    font-size: 2.8rem;
+    color: white;
+    margin-bottom: 20px;
+    text-shadow: 3px 3px 0px var(--cor-textos);
+}
+
+.hero-content p {
+    font-size: 1.3rem;
+    color: #FFF;
+    max-width: 700px;
+    margin: 0 auto 30px auto;
+    font-weight: bold;
+    text-shadow: 1px 1px 0px var(--cor-textos);
+}
+
+.btn-primary {
+    display: inline-block;
+    background-color: var(--cor-botoes);
+    color: white;
+    padding: 15px 35px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 20px;
+    border: var(--borda-cartoon);
+    box-shadow: 0 6px 0 var(--cor-textos);
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-primary:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 0 var(--cor-textos);
+}
+
+.btn-primary:active {
+    transform: translateY(2px);
+    box-shadow: 0 2px 0 var(--cor-textos);
+}
+
+/* ==========================================
+   ESTILIZAÇÃO DOS CARDS E SEÇÕES
+   ========================================== */
+.card-section {
+    background: var(--cor-card-fundo);
+    border: var(--borda-cartoon);
+    border-radius: 30px;
+    padding: 30px;
+    margin-bottom: 40px;

@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agrinho 2026: Planeta Sustentável</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header-flex">
+            <div class="logo">
+                <i class="fa-solid fa-seedling"></i> Agrinho <span>2026</span>
+            </div>
+            
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <nav class="nav-menu" id="navMenu">
+                <a href="#introducao" class="nav-link">Introdução</a>
+                <a href="#sustentabilidade" class="nav-link">Sustentabilidade</a>
+                <a href="#tecnologia" class="nav-link">Tecnologia</a>
+                <a href="#impactos" class="nav-link">Impactos</a>
+                <a href="#quiz-section" class="nav-btn">Jogar Quiz!</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container hero-content">
+            <h1>Semeando o Futuro com Tecnologia! 🚀🌱</h1>
+            <p>Descubra como a tecnologia, a agricultura e o cuidado com a natureza se unem para criar um planeta muito mais feliz e saudável.</p>
+            <a href="#introducao" class="btn-primary">Começar Aventura! <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+    </section>
+
+    <main class="container">
+        
+        <section id="introducao" class="card-section text-center">
+            <h2><i class="fa-solid fa-star icon-cartoon"></i> O que é o Agrinho 2026?</h2>
+            <p>O Agrinho é uma jornada incrível que nos ensina a olhar para o campo com os olhos do futuro! Este ano, nosso objetivo é mostrar que a <strong>tecnologia</strong> e a <strong>sustentabilidade</strong> andam de mãos dadas com o produtor rural. Juntos, podemos produzir alimentos saudáveis sem machucar o nosso planeta!</p>
+        </section>
+
+        <section id="sustentabilidade" class="card-section">
+            <h2 class="text-center"><i class="fa-solid fa-earth-americas icon-cartoon"></i> Sustentabilidade no Campo</h2>
+            <div class="grid-3">
+                <div class="box-cartoon-item item-verde">
+                    <h3><i class="fa-solid fa-droplet"></i> Água Consciente</h3>
+                    <p>Uso de irrigação inteligente que gasta apenas a gota que a planta realmente precisa, evitando o desperdício.</p>
+                </div>
+                <div class="box-cartoon-item item-laranja">
+                    <h3><i class="fa-solid fa-sun"></i> Energia Limpa</h3>
+                    <p>Fazendas que utilizam a força do sol (energia solar) e do vento (eólica) para fazer as máquinas funcionarem!</p>
+                </div>
+                <div class="box-cartoon-item item-azul">
+                    <h3><i class="fa-solid fa-recycle"></i> Reciclagem e Solo</h3>
+                    <p>Transformação de restos de folhas e alimentos em adubo natural, deixando a terra forte e cheia de vida.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="tecnologia" class="card-section">
+            <h2 class="text-center"><i class="fa-solid fa-robot icon-cartoon"></i> Super Tecnologias do Agro</h2>
+            <div class="grid-2">
+                <div class="box-cartoon-item">
+                    <h3><i class="fa-solid fa-helicopter"></i> Drones Voadores</h3>
+                    <p>Eles sobrevoam as plantações tirando fotos detalhadas e avisando o fazendeiro exatamente onde as plantações precisam de água ou cuidado.</p>
+                </div>
+                <div class="box-cartoon-item">
+                    <h3><i class="fa-solid fa-microchip"></i> Sensores e I.A.</h3>
+                    <p>Pequenos robozinhos enterrados na terra "conversam" com a Inteligência Artificial para dizer se o solo está com sede ou com fome de nutrientes.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="impactos" class="card-section text-center">
+            <h2><i class="fa-solid fa-face-smile-beam icon-cartoon"></i> Todo Mundo Sai Ganhando!</h2>
+            <p class="subtitle">Veja os superpoderes que a tecnologia sustentável traz para o nosso dia a dia:</p>
+            
+            <div class="grid-4">
+                <div class="mini-card">
+                    <h4>👨‍🌾 Produtores</h4>
+                    <p>Trabalho mais fácil e colheitas muito maiores.</p>
+                </div>
+                <div class="mini-card">
+                    <h4>🏙️ Cidades</h4>
+                    <p>Alimentos fresquinhos e mais saudáveis na mesa.</p>
+                </div>
+                <div class="mini-card">
+                    <h4>🌳 Meio Ambiente</h4>
+                    <p>Florestas protegidas e rios sempre limpos.</p>
+                </div>
+                <div class="mini-card">
+                    <h4>💰 Economia</h4>
+                    <p>Geração de novos empregos tecnológicos no campo.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="quiz-section" class="card-section quiz-box">
+            <div class="text-center">
+                <h2><i class="fa-solid fa-gamepad icon-cartoon"></i> Desafio do Agrinho: O Quiz!</h2>
+                <p>Será que você já é um herói da sustentabilidade? Teste seus conhecimentos agora!</p>
+            </div>
+            
+            <div id="quiz-container">
+                <div id="question-box">
+                    <h3 id="question-text">Carregando pergunta...</h3>
+                    <div id="options-container" class="options-grid">
+                        </div>
+                </div>
+                
+                <div id="result-box" class="hide text-center">
+                    <h3 id="result-title">Incrível!</h3>
+                    <p id="result-text">Você acertou X de Y perguntas.</p>
+                    <button id="restart-btn" class="btn-primary">Jogar Novamente <i class="fa-solid fa-rotate-right"></i></button>
+                </div>
+            </div>
+        </section>
+
+        <section class="card-section text-center ajeitar-futuro">
+            <h2><i class="fa-solid fa-hand-holding-heart icon-cartoon"></i> O Futuro Começa Agora!</h2>
+            <blockquote class="cartoon-quote">
+                "A agricultura do futuro não cuida apenas de plantas, ela cuida de pessoas, de tecnologia e do amanhã. Faça você também a sua parte!"
+            </blockquote>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container text-center">
+            <p>&copy; 2026 Projeto Agrinho Escolar. Criado com ❤️, Tecnologia e Sustentabilidade.</p>
+            <p class="sub-footer">Desenvolvido para fins educativos.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
